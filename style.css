@@ -2,7 +2,7 @@
 :root { color-scheme: light; --paper:#fffff8; --ink:#292923; --link:#19499e; --rule:#aaa79c; }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--paper); color:var(--ink); font: 16px/1.65 "Courier Prime","Courier New",monospace; }
-#all_wrap { max-width:1000px; margin:0 auto; padding:0 24px 32px; min-height:100vh; display:flex; flex-direction:column; }
+#all_wrap { max-width:1600px; margin:0 auto; padding:0 24px 32px; min-height:100vh; display:flex; flex-direction:column; }
 header { position:sticky; top:0; z-index:10; background:var(--paper); border-bottom:1px solid var(--rule); padding:16px 0; }
 #menu,#social_menu { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:8px 22px; }
 #menu a { color:var(--link); font-weight:normal; text-decoration:none; }
